@@ -24,11 +24,11 @@
 | Project | Description | Tech |
 |---|---|---|
 | [Network Scanner](#) | Custom port & service scanner | Python, Nmap |
-| [Web Vuln Scanner](#) | Detects common web vulnerabilities | Python, Requests |
+| [Pdf_Scanner](#) | Looks inside a PDF (including compressed streams) for the features that malicious PDFs rely on | Python, Requests |
 | [Log Analyzer](#) | Parses and flags suspicious logs | Python, Regex |
 | [Keylogger (Lab)](#) | Educational keylogger for lab use | Python |
-| [CTF Writeups](#) | Documented CTF solutions | Markdown |
-
+| [Revocation Checker](#) | OCSP, CRL | Python |
+| [Cors Scanner](#) | Tests an endpoint against a set of attacker-controlled Origin headers | Python |
 ---
 
 ## 📜 Certifications
